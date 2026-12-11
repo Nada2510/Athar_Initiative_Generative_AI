@@ -1,0 +1,2 @@
+timestamp,model,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,total_tokens,input_cost,output_cost,total_cost,latency_s,est_prompt_tokens
+2026-11-27T11:55:31+00:00,gpt-6-luna,27,0,55,8,82,2.7e-06,2.75e-05,3.0200000000000002e-05,1.698,28
