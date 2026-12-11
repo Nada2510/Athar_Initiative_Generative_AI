@@ -1,0 +1,5 @@
+{
+  "A1001": {"customer": "Sara Ahmed", "items": ["USB-C cable", "Phone case"], "total": 24.50, "status": "Shipped"},
+  "A1002": {"customer": "Omar Hassan", "items": ["Mechanical keyboard"], "total": 89.99, "status": "Processing"},
+  "A1003": {"customer": "Laila Nabil", "items": ["Monitor stand", "HDMI cable", "Mouse pad"], "total": 61.20, "status": "Delivered"}
+}
