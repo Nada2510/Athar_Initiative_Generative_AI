@@ -1,0 +1,5 @@
+- Use Python 3.11+ and the Python standard library only (no third-party packages).
+- Use `decimal.Decimal` for exact numeric/rate calculations; never use floating-point arithmetic.
+- Always open CSV and text files with `encoding="utf-8-sig"` (read) or `encoding="utf-8"` (write) for Arabic text and BOM safety.
+- Run the module with `python reorder_alert.py stock.csv` and run tests with `python -m unittest discover -s tests -v`.
+- Ask before changing `SPEC.md` or anything inside `tests/`.
