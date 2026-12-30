@@ -1,0 +1,5 @@
+gradio==6.34.0
+openai
+requests
+python-dotenv
+tzdata
