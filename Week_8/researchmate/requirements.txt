@@ -1,0 +1,4 @@
+openai-agents
+gradio
+pydantic
+python-dotenv
